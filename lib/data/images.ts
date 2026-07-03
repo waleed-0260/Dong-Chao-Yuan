@@ -1,0 +1,37 @@
+export function unsplash(id: string, w = 800, h = 600) {
+  return `https://images.unsplash.com/photo-${id}?w=${w}&h=${h}&fit=crop&auto=format&q=80`;
+}
+
+export const IMG = {
+  heroGoose: unsplash("1552566626-52f8b828add9", 1600, 1000),
+  dimSumSteamer: unsplash("1546069901-ba9599a7e63c"),
+  dumplings1: unsplash("1563245372-f21724e3856d"),
+  dumplings2: unsplash("1585032226651-759b368d7246"),
+  seafood1: unsplash("1559339352-11d035aa65de"),
+  soup1: unsplash("1559847844-5315695dadae"),
+  food1: unsplash("1541014741259-de529411b96a"),
+  restaurant1: unsplash("1476224203421-9ac39bcb3327"),
+  dimSum2: unsplash("1567620905732-2d1ec7ab7445"),
+  fineDining: unsplash("1512058564366-18510be2db19"),
+  food2: unsplash("1414235077428-338989a2e8c0"),
+  chineseFood1: unsplash("1555126634-323283e090fa"),
+  bambooSteamer: unsplash("1532980400857-e8d9d275d858"),
+  dumplings3: unsplash("1607330289024-1535c6b4e1c1"),
+  diningRoom: unsplash("1519708227418-c8fd9a32b7a2"),
+  restaurant2: unsplash("1552611052-33e04de081de"),
+  food3: unsplash("1550966871-3ed3cdb5ed0c"),
+  restaurant3: unsplash("1504674900247-0877df9cc836"),
+  food4: unsplash("1455619452474-d2be8b1e70cd"),
+  food5: unsplash("1533777857889-4be7c70b33f7"),
+  drink1: unsplash("1504754524776-8f4f37790ca0"),
+  food6: unsplash("1445116572660-236099ec97a0"),
+  food7: unsplash("1467003909585-2f8a72700288"),
+  chineseFood2: unsplash("1526318472351-c75fcf070305"),
+  food8: unsplash("1559305616-3f99cd43e353"),
+  food9: unsplash("1516684732162-798a0062be99"),
+  food10: unsplash("1626804475297-41608ea09aeb"),
+  food11: unsplash("1607013251379-e6eecfffe234"),
+  food12: unsplash("1512621776951-a57141f2eefd"),
+  food13: unsplash("1618889482923-38250401a84e"),
+  food14: unsplash("1592861956120-e524fc739696"),
+} as const;
